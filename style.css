@@ -1,0 +1,110 @@
+@font-face {
+    font-family: Inter;
+    src: url(fonts/static/Inter-Bold.ttf) ,
+    url(fonts/static/Inter-SemiBold.ttf) ,
+    url(fonts/static/Inter-Regular.ttf);
+}
+ 
+:root{
+    --green:  hsl(75, 94%, 57%); 
+    --white: hsl(0, 0%, 100%);
+    --grey700: hsl(0, 0%, 20%);
+    --grey800: hsl(0, 0%, 12%);
+    --grey900: hsl(0, 0%, 8%);
+}
+     *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Inter;
+     }
+
+        @media (max-width: 600px) {
+           .container .content {
+                max-width:100% ;
+            }
+            
+        }
+        
+        @media (min-width: 601px) {
+            .content {
+                width: 90%;
+            }
+            
+        }
+        @media (min-width: 768px) {
+            .content {
+             max-width: 80%;
+
+            }
+            
+        }
+        @media (min-width: 992px) {
+            .content {
+             max-width:70%;
+
+            }
+            
+        }
+        @media (min-width: 1200px) {
+            .content {
+                max-width: 30%;
+            }
+            
+        }
+
+
+
+        body{
+            background-color: var(--grey900);
+        }
+        .container{
+            display: flex;
+            align-items: center;
+            text-align: center;
+            margin-top: 5rem;
+            width: 100%;
+            
+        }
+        .container .content{
+            background-color:var(--grey800);
+            margin: auto;
+            text-align: center;
+            border-radius: 20px;
+            max-width: 30%;
+            height: 70%;
+        }
+        .container .content .header img{
+            width: 90px;
+            height: 90px;
+            border-radius: 50%;
+            margin-top: 30px;
+
+        }
+        .container .content .header .con{
+            color: #fff;
+            margin-top: .5rem;
+        }
+        .container .content .header .con h3{
+            color: var(--green);
+            margin: .5rem 0;
+        }
+         .container .content .header .con p{
+            font-size: 8.em;
+            font-weight: 700;
+         }
+         .container .btns{
+            margin-top: 1rem;
+            padding-bottom: 2rem;
+            
+         }
+         .container .btns button{
+            background: var(--grey700);
+            font-size: 1.1rem;
+            color: var(--white);
+            padding: 1rem;
+            margin: .5rem;
+            width: 85%;
+            border: none;
+         }
+
